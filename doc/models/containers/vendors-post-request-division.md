@@ -1,0 +1,14 @@
+
+# Vendors Post Request Division
+
+## Data Type
+
+`string|DivisionsPostRequest`
+
+## Cases
+
+| Type |
+|  --- |
+| `string` |
+| [`DivisionsPostRequest`](../../../doc/models/divisions-post-request.md) |
+
