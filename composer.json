@@ -1,5 +1,5 @@
 {
-    "name": "payrix/payrix-api-sdk",
+    "name": "payrix/payrix-api-sdk-php",
     "description": "SDKs for Payrix API",
     "type": "library",
     "keywords": [],
